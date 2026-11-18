@@ -292,7 +292,7 @@ The discovery script requires read-only access. We recommend a dedicated IAM rol
 ├── build-single-file.sh          # Build script (produces rma-advisor.html)
 ├── README.md                     # This file
 ├── package.json                  # Dev dependencies
-├── vitest.config.js              # Test configuration
+├── vitest.config.mjs             # Test configuration
 ├── docs/images/                  # Screenshots for README
 └── tests/                        # Property-based and unit tests
     ├── security-csv-sanitization.property.test.js
@@ -306,9 +306,11 @@ The discovery script requires read-only access. We recommend a dedicated IAM rol
 
 ## 🧪 Running Tests
 
+Requires Node.js 22.12 or later.
+
 ```bash
-npm install          # Install dev dependencies (vitest, fast-check)
-npx vitest run       # Run all 86 tests
+npm install          # Install dev dependencies (vitest, fast-check, jsdom)
+npx vitest run       # Run the full test suite
 ```
 
 ---
