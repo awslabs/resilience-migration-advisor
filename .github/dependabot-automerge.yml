@@ -1,0 +1,2 @@
+# Major-version security updates may merge automatically, but only after CI passes.
+major-version: allow

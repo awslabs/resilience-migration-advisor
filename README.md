@@ -313,6 +313,8 @@ npm install          # Install dev dependencies (vitest, fast-check, jsdom)
 npx vitest run       # Run the full test suite
 ```
 
+The same tests and the single-file build also run in CI on every pull request and every push to `main`.
+
 ---
 
 ## 📄 License
